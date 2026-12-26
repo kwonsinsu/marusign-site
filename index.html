@@ -1,0 +1,1492 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>마루디자인광고기획 | 진천·충북 간판·현수막·기업 사인 전문</title>
+<meta name="description" content="충북 진천군 간판·후광잔넬간판·고무스카시·기업 외벽 로고 교체·현수막 제작 및 시공 전문 마루디자인광고기획. 문의 043-533-7755.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="마루디자인광고기획 | 진천·충북 간판·현수막 전문">
+<meta property="og:description" content="채널간판·후광잔넬간판·고무스카시·기업 로고 교체·현수막 맞춤 제작 및 안전 시공.">
+<meta property="og:image" content="img/nail_space.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Do+Hyeon&display=swap" rel="stylesheet">
+<style>
+/*
+  Design concept — 3 off-phone forms considered:
+  1. Illuminated black aluminum channel signboard mounted on dark charcoal fascia with warm gold halo backlight
+  2. Slate-green workshop cutting mat with crisp white measurement grid lines
+  3. Glossy painted metal color-sample swatch book
+
+  Chosen: (1) Architectural channel signboard fascia itself.
+  Ground: deep matte charcoal-aluminum (#111418) with subtle vertical seam texture and elevated dark panel (#191e24).
+  Accent: warm amber-gold halo backlight (#eab95f) echoing the real 네일_공간 backlit channel sign and 메이벨 studio sign.
+  Typography: Do Hyeon for signboard display titles, Pretendard for clean Korean reading, Barlow Condensed for project indices.
+*/
+
+:root {
+  --bg: #111418;
+  --surface: #181c22;
+  --surface-2: #20262e;
+  --line: rgba(255, 255, 255, 0.10);
+  --line-strong: rgba(234, 185, 95, 0.38);
+  --text: #f5f3ee;
+  --muted: #b1b6bf;
+  --accent: #eab95f;
+  --accent-soft: rgba(234, 185, 95, 0.14);
+  --accent-ink: #17130a;
+  --danger: #e26d5c;
+  --ok: #6cc997;
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 90% 42% at 50% -6%, rgba(234, 185, 95, 0.16), transparent 65%),
+    repeating-linear-gradient(90deg, transparent 0, transparent 79px, rgba(255, 255, 255, 0.018) 79px, rgba(255, 255, 255, 0.018) 80px);
+  padding-bottom: calc(36px + env(safe-area-inset-bottom));
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  color: inherit;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- Top Signboard Fascia Bar ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(17, 20, 24, 0.88);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 58px;
+  gap: 12px;
+}
+
+.brand-mini {
+  font-family: "Do Hyeon", "Pretendard", sans-serif;
+  font-size: 19px;
+  letter-spacing: 0.02em;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-mini svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.top-call {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+  font-size: 13px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ---------- Hero Signboard ---------- */
+.hero {
+  padding: 40px 0 32px;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.fascia {
+  position: relative;
+  padding: 28px 24px 26px;
+  border-radius: 20px;
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.045) 0%, rgba(255, 255, 255, 0.01) 50%, rgba(0, 0, 0, 0.18) 100%),
+    #14181d;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 24px 50px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+}
+
+.fascia::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  opacity: 0.7;
+}
+
+.hero-title {
+  margin: 0 0 10px;
+  font-family: "Do Hyeon", "Pretendard", sans-serif;
+  font-size: clamp(34px, 7.5vw, 56px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: 0.01em;
+  color: #fdfbf6;
+  text-shadow:
+    0 0 28px rgba(234, 185, 95, 0.34),
+    0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+.hero-tagline {
+  margin: 0 0 12px;
+  font-size: clamp(16px, 2.8vw, 20px);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.hero-sub {
+  margin: 0 0 22px;
+  font-size: 15px;
+  color: var(--muted);
+  max-width: 540px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 18px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.btn-ghost {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+  border-color: var(--line);
+}
+
+.hero-photo-frame {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: #0d1014;
+  border: 1px solid var(--line);
+}
+
+.hero-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-photo-cap {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(14, 17, 21, 0.84);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 13px;
+}
+
+.hero-photo-cap strong {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.hero-photo-cap span {
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.stat {
+  padding: 14px 12px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  text-align: center;
+}
+
+.stat b {
+  display: block;
+  font-family: "Barlow Condensed", "Do Hyeon", sans-serif;
+  font-size: 26px;
+  line-height: 1.1;
+  color: var(--accent);
+}
+
+.stat span {
+  display: block;
+  margin-top: 3px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ---------- Sections ---------- */
+section {
+  padding: 36px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.section-title {
+  margin: 0;
+  font-family: "Do Hyeon", "Pretendard", sans-serif;
+  font-size: clamp(24px, 4.5vw, 30px);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.section-desc {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ---------- Category Filter ---------- */
+.filter-strip {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  margin-bottom: 18px;
+  min-width: 0;
+  scrollbar-width: none;
+}
+.filter-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-btn {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+/* ---------- Portfolio Grid ---------- */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.proj-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.proj-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: #0d1014;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.proj-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.proj-idx {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(14, 17, 21, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.proj-ba-bar {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  gap: 6px;
+}
+
+.ba-btn {
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(14, 17, 21, 0.84);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ba-btn.active {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+.proj-body {
+  padding: 16px 18px 18px;
+}
+
+.proj-cat {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.proj-title {
+  margin: 0 0 6px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.proj-desc {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.proj-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.proj-open {
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* ---------- Services Grid ---------- */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.svc-item {
+  padding: 18px 16px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.svc-item h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.svc-item p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* ---------- Process Strip ---------- */
+.process-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.proc-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.proc-num {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 24px;
+  line-height: 1;
+  color: var(--accent);
+  width: 28px;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+.proc-step strong {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 3px;
+}
+
+.proc-step span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ---------- Contact & Map ---------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.contact-card {
+  padding: 20px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.info-list {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.info-row {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  gap: 10px;
+  align-items: baseline;
+  font-size: 15px;
+}
+
+.info-label {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.info-val {
+  color: var(--text);
+  font-weight: 600;
+  word-break: keep-all;
+}
+
+.map-box {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #14181d;
+}
+
+.map-box iframe {
+  width: 100%;
+  height: 240px;
+  border: 0;
+  display: block;
+}
+
+.map-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px;
+  background: var(--surface-2);
+  border-top: 1px solid var(--line);
+}
+
+.map-link {
+  flex: 1;
+  min-width: 120px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ---------- Footer & Owner Edit ---------- */
+footer {
+  padding: 28px 0 12px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.owner-btn {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 10px;
+  border: 1px dashed rgba(234, 185, 95, 0.45);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ---------- Modals ---------- */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(8, 10, 13, 0.88);
+  backdrop-filter: blur(8px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  padding-bottom: calc(16px + env(safe-area-inset-bottom));
+}
+
+.modal-backdrop.open {
+  display: flex;
+}
+
+.modal-sheet {
+  width: 100%;
+  max-width: 680px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.modal-head h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.close-btn {
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.lb-main-img {
+  width: 100%;
+  max-height: 52vh;
+  object-fit: contain;
+  background: #0a0c0f;
+  border-radius: 14px;
+  display: block;
+}
+
+.lb-thumbs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  margin-top: 10px;
+  padding-bottom: 4px;
+}
+
+.lb-thumb {
+  width: 74px;
+  height: 56px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid transparent;
+  padding: 0;
+  background: #0a0c0f;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.lb-thumb.active {
+  border-color: var(--accent);
+}
+
+.lb-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.lb-cap {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ---------- Edit Form ---------- */
+.field-group {
+  margin-bottom: 14px;
+}
+
+.field-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.field-group input,
+.field-group textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+}
+
+.field-group textarea {
+  min-height: 76px;
+  resize: vertical;
+}
+
+.edit-divider {
+  margin: 18px 0 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.save-bar {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.save-bar .btn {
+  flex: 1;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(24px + env(safe-area-inset-bottom));
+  transform: translateX(-50%) translateY(20px);
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 80;
+  white-space: nowrap;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* ---------- Wide Layouts (Tablet / PC Web Link) ---------- */
+@media (min-width: 760px) {
+  .hero {
+    padding: 56px 0 48px;
+  }
+  .hero-grid {
+    grid-template-columns: 1.08fr 0.92fr;
+    gap: 32px;
+  }
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .services-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .process-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .proc-step {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .contact-grid {
+    grid-template-columns: 0.92fr 1.08fr;
+    align-items: start;
+  }
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="brand-mini">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#eab95f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="12" rx="2"/>
+        <path d="M8 21h8M12 17v4M7 10h6M7 13h10"/>
+      </svg>
+      <span id="navBrand">마루디자인광고기획</span>
+    </div>
+    <a class="top-call" id="navPhoneLink" href="tel:043-533-7755">전화 문의</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="fascia">
+          <h1 class="hero-title" id="heroBrand">마루디자인광고기획</h1>
+          <p class="hero-tagline" id="heroTagline">간판 · 현수막 · 기업 사인물 맞춤 제작·시공</p>
+          <p class="hero-sub" id="heroSub">충북 진천을 중심으로 채널간판, 후광잔넬간판, 고무스카시, 기업 외벽 로고 교체까지 디자인부터 안전 시공까지 직접 책임집니다.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="heroPhoneBtn" href="tel:043-533-7755">📞 <span id="heroPhoneText">043-533-7755</span></a>
+            <a class="btn btn-ghost" href="#portfolio">시공 사례 보기</a>
+          </div>
+        </div>
+        <div class="stats-row">
+          <div class="stat">
+            <b>4</b>
+            <span>주요 공개 포트폴리오</span>
+          </div>
+          <div class="stat">
+            <b>1:1</b>
+            <span>현장 실측·맞춤 디자인</span>
+          </div>
+          <div class="stat">
+            <b>충북</b>
+            <span id="statArea">진천·인근 지역 시공</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-photo-frame">
+        <img src="img/nail_space.jpg" alt="네일_공간 후광잔넬간판 시공 사진">
+        <div class="hero-photo-cap">
+          <strong>네일_공간</strong>
+          <span>후광잔넬간판 · 돌출간판</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">실제 시공 포트폴리오</h2>
+          <p class="section-desc">사진을 누르면 크게 보고, 전·후 비교 버튼으로 교체 모습을 확인할 수 있어요.</p>
+        </div>
+      </div>
+
+      <div class="filter-strip" id="filterStrip" role="tablist" aria-label="시공 분류">
+        <button class="filter-btn active" data-cat="all" type="button">전체</button>
+        <button class="filter-btn" data-cat="channel" type="button">채널 · 후광간판</button>
+        <button class="filter-btn" data-cat="corp" type="button">기업 로고</button>
+        <button class="filter-btn" data-cat="scashi" type="button">고무스카시</button>
+        <button class="filter-btn" data-cat="public" type="button">기관 · 공공</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">주요 제작 · 시공 품목</h2>
+          <p class="section-desc">상가·어린이집·공장·사무실 현장 특성에 맞춰 제작합니다.</p>
+        </div>
+      </div>
+      <div class="services-grid">
+        <div class="svc-item">
+          <h3>채널 · 후광잔넬간판</h3>
+          <p>낮에도 선명하고 밤에 은은하게 빛나는 전면·후광 LED 입체 간판</p>
+        </div>
+        <div class="svc-item">
+          <h3>고무스카시 간판</h3>
+          <p>깔끔한 입체감과 고급스러운 색감의 매장·스튜디오 외벽 사인</p>
+        </div>
+        <div class="svc-item">
+          <h3>기업 로고 · 외벽 사인</h3>
+          <p>공장·본관 대형 로고 신규 설치 및 노후 간판 교체 작업</p>
+        </div>
+        <div class="svc-item">
+          <h3>현수막 · 시트지 · 돌출</h3>
+          <p>행사 현수막, 유리문 썬팅·시트지, 원형 돌출간판, 인쇄·홍보물</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">상담부터 시공까지</h2>
+        </div>
+      </div>
+      <div class="process-list">
+        <div class="proc-step">
+          <div class="proc-num">01</div>
+          <div>
+            <strong>전화 상담 · 문의</strong>
+            <span>원하시는 간판 종류와 현장 위치를 편하게 말씀해 주세요.</span>
+          </div>
+        </div>
+        <div class="proc-step">
+          <div class="proc-num">02</div>
+          <div>
+            <strong>현장 실측 · 견적</strong>
+            <span>설치 환경과 크기를 확인해 맞춤 견적을 안내드립니다.</span>
+          </div>
+        </div>
+        <div class="proc-step">
+          <div class="proc-num">03</div>
+          <div>
+            <strong>시안 확인 · 제작</strong>
+            <span>건물 분위기에 맞는 디자인 시안을 확정하고 제작합니다.</span>
+          </div>
+        </div>
+        <div class="proc-step">
+          <div class="proc-num">04</div>
+          <div>
+            <strong>안전 시공 · 마감</strong>
+            <span>고소장비·전문 작업으로 튼튼하고 깔끔하게 마무리합니다.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & MAP -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">오시는 길 · 견적 문의</h2>
+          <p class="section-desc">시공 문의나 현장 실측 요청은 전화로 가장 빠릅니다.</p>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="info-list">
+            <div class="info-row">
+              <span class="info-label">상호</span>
+              <span class="info-val" id="infoBrand">마루디자인광고기획</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">전화</span>
+              <span class="info-val"><a id="infoPhoneLink" href="tel:043-533-7755"><span id="infoPhone">043-533-7755</span></a></span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">주소</span>
+              <span class="info-val" id="infoAddress">충청북도 진천군 진천읍 중앙동8길 30-1</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">영업시간</span>
+              <span class="info-val" id="infoHours">전화 상담 후 방문·실측 진행</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">시공지역</span>
+              <span class="info-val" id="infoArea">충북 진천군 · 청주 · 음성 등 충북 전 지역</span>
+            </div>
+          </div>
+          <a class="btn btn-primary" style="width:100%" id="contactCallBtn" href="tel:043-533-7755">📞 지금 전화로 견적 문의하기</a>
+        </div>
+
+        <div class="map-box">
+          <div style="padding:26px 20px;background:radial-gradient(circle at 80% 20%, rgba(234,185,95,0.16), transparent 60%), #151a20;">
+            <div style="font-size:13px;font-weight:700;color:var(--accent);margin-bottom:6px;">위치 안내</div>
+            <div style="font-size:18px;font-weight:700;margin-bottom:6px;">충청북도 진천군 진천읍 중앙동8길 30-1</div>
+            <div style="font-size:13px;color:var(--muted);">지번: 진천읍 읍내리 122-131 · 우편번호 27834</div>
+          </div>
+          <div class="map-links">
+            <a class="map-link" href="https://map.naver.com/p/search/%EB%A7%88%EB%A3%A8%EB%94%94%EC%9E%90%EC%9D%B8%EA%B4%91%EA%B3%A0%EA%B8%B0%ED%9A%8D%20%EC%A7%84%EC%B2%9C" target="_blank" rel="noopener">네이버 지도</a>
+            <a class="map-link" href="https://place.map.kakao.com/2110667678" target="_blank" rel="noopener">카카오맵 열기</a>
+            <a class="map-link" href="https://maps.google.com/?cid=2241917721791868656&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener">구글 지도 열기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong id="footerBrand">마루디자인광고기획</strong> · <span id="footerAddress">충청북도 진천군 진천읍 중앙동8길 30-1</span></div>
+    <div style="margin-top:4px;">© 마루디자인광고기획</div>
+    <div class="footer-actions">
+      <button class="owner-btn" id="openEditBtn" type="button">사장님 정보 수정</button>
+      <a class="btn btn-ghost" style="min-height:44px;font-size:13px;" href="tel:043-533-7755">전화 견적 문의</a>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX MODAL -->
+<div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-label="시공 사진 상세">
+  <div class="modal-sheet">
+    <div class="modal-head">
+      <h3 id="lbTitle">시공 상세</h3>
+      <button class="close-btn" id="lbClose" type="button" aria-label="닫기">✕</button>
+    </div>
+    <img class="lb-main-img" id="lbImg" src="" alt="">
+    <div class="lb-thumbs" id="lbThumbs"></div>
+    <p class="lb-cap" id="lbCap"></p>
+  </div>
+</div>
+
+<!-- OWNER EDIT MODAL -->
+<div class="modal-backdrop" id="editModal" role="dialog" aria-modal="true" aria-label="사장님 정보 수정">
+  <div class="modal-sheet">
+    <div class="modal-head">
+      <h3>사장님 정보 수정</h3>
+      <button class="close-btn" id="editClose" type="button" aria-label="닫기">✕</button>
+    </div>
+    <p style="margin:0 0 14px;font-size:13px;color:var(--muted);">이 브라우저에 미리보기 수정 사항이 저장됩니다. 전체 방문자에게 반영하려면 원본 파일을 업데이트해 주세요.</p>
+
+    <div class="field-group">
+      <label for="fBrand">상호명</label>
+      <input id="fBrand" type="text">
+    </div>
+    <div class="field-group">
+      <label for="fTagline">한 줄 소개</label>
+      <input id="fTagline" type="text">
+    </div>
+    <div class="field-group">
+      <label for="fSub">상세 소개 문구</label>
+      <textarea id="fSub"></textarea>
+    </div>
+    <div class="field-group">
+      <label for="fPhone">대표 전화번호</label>
+      <input id="fPhone" type="tel" placeholder="043-533-7755">
+    </div>
+    <div class="field-group">
+      <label for="fAddress">주소</label>
+      <input id="fAddress" type="text">
+    </div>
+    <div class="field-group">
+      <label for="fHours">영업시간 안내</label>
+      <input id="fHours" type="text">
+    </div>
+    <div class="field-group">
+      <label for="fArea">시공 가능 지역</label>
+      <input id="fArea" type="text">
+    </div>
+
+    <div class="edit-divider">시공 사례 제목 · 설명 수정</div>
+    <div id="projEditFields"></div>
+
+    <div class="save-bar">
+      <button class="btn btn-ghost" id="editCancel" type="button">취소</button>
+      <button class="btn btn-primary" id="editSave" type="button">저장하기</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">저장했어요!</div>
+
+<script>
+(function () {
+  var DEFAULTS = {
+    brand: "마루디자인광고기획",
+    tagline: "간판 · 현수막 · 기업 사인물 맞춤 제작·시공",
+    sub: "충북 진천을 중심으로 채널간판, 후광잔넬간판, 고무스카시, 기업 외벽 로고 교체까지 디자인부터 안전 시공까지 직접 책임집니다.",
+    phone: "043-533-7755",
+    address: "충청북도 진천군 진천읍 중앙동8길 30-1",
+    hours: "전화 상담 후 방문·실측 진행",
+    area: "충북 진천군 · 청주 · 음성 등 충북 전 지역"
+  };
+
+  var PROJECTS = [
+    {
+      id: "mayvel",
+      idx: "01",
+      cat: "scashi",
+      catLabel: "고무스카시 간판",
+      title: "메이벨 (MAYVEL)",
+      desc: "기존 외벽을 깔끔하게 정리하고 고급스러운 입체 고무스카시 간판으로 새롭게 시공했습니다.",
+      location: "충북 진천읍 중앙동5길",
+      photos: [
+        { src: "img/mayvel_after.jpg", label: "시공 후" },
+        { src: "img/mayvel_before.jpg", label: "시공 전" }
+      ],
+      hasBeforeAfter: true
+    },
+    {
+      id: "geummun",
+      idx: "02",
+      cat: "corp",
+      catLabel: "기업 로고 교체",
+      title: "금문철강 진천공장",
+      desc: "공장 외벽과 본관 건물의 기존 로고를 철거하고 선명한 신규 기업 로고로 전면 교체했습니다.",
+      location: "충북 진천군",
+      photos: [
+        { src: "img/geummun_after.jpg", label: "시공 후" },
+        { src: "img/geummun_before.jpg", label: "시공 전" },
+        { src: "img/geummun_closeup.jpg", label: "클로즈업" },
+        { src: "img/geummun_main.jpg", label: "본관 완료" }
+      ],
+      hasBeforeAfter: true
+    },
+    {
+      id: "nail",
+      idx: "03",
+      cat: "channel",
+      catLabel: "후광잔넬간판",
+      title: "네일_공간",
+      desc: "화이트 파사드 위에 은은한 골드빛 후광이 퍼지는 잔넬간판과 원형 돌출간판, 유리문 시트지를 시공했습니다.",
+      location: "충북 진천군",
+      photos: [
+        { src: "img/nail_space.jpg", label: "시공 완료" }
+      ],
+      hasBeforeAfter: false
+    },
+    {
+      id: "kinder",
+      idx: "04",
+      cat: "public",
+      catLabel: "채널간판 · 공공기관",
+      title: "국공립 진천어린이집",
+      desc: "멀리서도 또렷하게 잘 보이도록 크레인 고소작업으로 안전하게 채널간판을 설치했습니다.",
+      location: "충북 진천군",
+      photos: [
+        { src: "img/kindergarten.jpg", label: "시공 현장" }
+      ],
+      hasBeforeAfter: false
+    }
+  ];
+
+  function readVal(key, fallback) {
+    try {
+      var v = localStorage.getItem(key);
+      return (v !== null && v !== "") ? v : fallback;
+    } catch (e) {
+      return fallback;
+    }
+  }
+
+  function writeVal(key, value) {
+    try {
+      localStorage.setItem(key, value);
+    } catch (e) {}
+  }
+
+  function telHref(phone) {
+    return "tel:" + String(phone || "").replace(/[^0-9+]/g, "");
+  }
+
+  function getField(name) {
+    return readVal("maru_field_" + name, DEFAULTS[name]);
+  }
+
+  function getProjTitle(p) {
+    return readVal("maru_proj_" + p.id + "_title", p.title);
+  }
+
+  function getProjDesc(p) {
+    return readVal("maru_proj_" + p.id + "_desc", p.desc);
+  }
+
+  function applyFields() {
+    var brand = getField("brand");
+    var tagline = getField("tagline");
+    var sub = getField("sub");
+    var phone = getField("phone");
+    var address = getField("address");
+    var hours = getField("hours");
+    var area = getField("area");
+
+    document.title = brand;
+    document.getElementById("navBrand").textContent = brand;
+    document.getElementById("heroBrand").textContent = brand;
+    document.getElementById("heroTagline").textContent = tagline;
+    document.getElementById("heroSub").textContent = sub;
+    document.getElementById("heroPhoneText").textContent = phone;
+    document.getElementById("infoBrand").textContent = brand;
+    document.getElementById("infoPhone").textContent = phone;
+    document.getElementById("infoAddress").textContent = address;
+    document.getElementById("infoHours").textContent = hours;
+    document.getElementById("infoArea").textContent = area;
+    document.getElementById("statArea").textContent = area.split("·")[0].trim() + "·인근 지역 시공";
+    document.getElementById("footerBrand").textContent = brand;
+    document.getElementById("footerAddress").textContent = address;
+
+    var href = telHref(phone);
+    document.getElementById("navPhoneLink").setAttribute("href", href);
+    document.getElementById("heroPhoneBtn").setAttribute("href", href);
+    document.getElementById("infoPhoneLink").setAttribute("href", href);
+    document.getElementById("contactCallBtn").setAttribute("href", href);
+  }
+
+  var activeCat = "all";
+  var cardSlideState = {};
+
+  function renderPortfolio() {
+    var grid = document.getElementById("portfolioGrid");
+    grid.innerHTML = "";
+    var list = activeCat === "all" ? PROJECTS : PROJECTS.filter(function (p) { return p.cat === activeCat; });
+
+    list.forEach(function (p) {
+      var curIdx = cardSlideState[p.id] || 0;
+      if (curIdx >= p.photos.length) curIdx = 0;
+
+      var card = document.createElement("article");
+      card.className = "proj-card";
+
+      var media = document.createElement("div");
+      media.className = "proj-media";
+      var img = document.createElement("img");
+      img.src = p.photos[curIdx].src;
+      img.alt = getProjTitle(p) + " " + p.photos[curIdx].label;
+      media.appendChild(img);
+
+      var idxBadge = document.createElement("span");
+      idxBadge.className = "proj-idx";
+      idxBadge.textContent = p.idx;
+      media.appendChild(idxBadge);
+
+      if (p.hasBeforeAfter) {
+        var baBar = document.createElement("div");
+        baBar.className = "proj-ba-bar";
+        [1, 0].forEach(function (photoIdx) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "ba-btn" + (curIdx === photoIdx ? " active" : "");
+          b.textContent = p.photos[photoIdx].label;
+          b.addEventListener("click", function (ev) {
+            ev.stopPropagation();
+            cardSlideState[p.id] = photoIdx;
+            renderPortfolio();
+          });
+          baBar.appendChild(b);
+        });
+        media.appendChild(baBar);
+      }
+
+      media.addEventListener("click", function () {
+        openLightbox(p, curIdx);
+      });
+
+      var body = document.createElement("div");
+      body.className = "proj-body";
+
+      var cat = document.createElement("div");
+      cat.className = "proj-cat";
+      cat.textContent = p.catLabel;
+
+      var title = document.createElement("h3");
+      title.className = "proj-title";
+      title.textContent = getProjTitle(p);
+
+      var desc = document.createElement("p");
+      desc.className = "proj-desc";
+      desc.textContent = getProjDesc(p);
+
+      var meta = document.createElement("div");
+      meta.className = "proj-meta";
+      var loc = document.createElement("span");
+      loc.textContent = p.location + " · 사진 " + p.photos.length + "장";
+      var openBtn = document.createElement("button");
+      openBtn.type = "button";
+      openBtn.className = "proj-open";
+      openBtn.textContent = "크게 보기";
+      openBtn.addEventListener("click", function () {
+        openLightbox(p, curIdx);
+      });
+
+      meta.appendChild(loc);
+      meta.appendChild(openBtn);
+      body.appendChild(cat);
+      body.appendChild(title);
+      body.appendChild(desc);
+      body.appendChild(meta);
+
+      card.appendChild(media);
+      card.appendChild(body);
+      grid.appendChild(card);
+    });
+  }
+
+  // Filter buttons
+  document.getElementById("filterStrip").addEventListener("click", function (ev) {
+    var btn = ev.target.closest(".filter-btn");
+    if (!btn) return;
+    activeCat = btn.getAttribute("data-cat");
+    document.querySelectorAll(".filter-btn").forEach(function (el) {
+      el.classList.toggle("active", el === btn);
+    });
+    renderPortfolio();
+  });
+
+  // Lightbox
+  var lbModal = document.getElementById("lightboxModal");
+  var lbImg = document.getElementById("lbImg");
+  var lbThumbs = document.getElementById("lbThumbs");
+  var lbTitle = document.getElementById("lbTitle");
+  var lbCap = document.getElementById("lbCap");
+
+  function openLightbox(proj, startIdx) {
+    lbTitle.textContent = getProjTitle(proj);
+    lbCap.textContent = getProjDesc(proj);
+    lbThumbs.innerHTML = "";
+
+    function show(i) {
+      lbImg.src = proj.photos[i].src;
+      lbImg.alt = getProjTitle(proj) + " " + proj.photos[i].label;
+      lbThumbs.querySelectorAll(".lb-thumb").forEach(function (t, ti) {
+        t.classList.toggle("active", ti === i);
+      });
+    }
+
+    if (proj.photos.length > 1) {
+      proj.photos.forEach(function (ph, i) {
+        var t = document.createElement("button");
+        t.type = "button";
+        t.className = "lb-thumb";
+        var ti = document.createElement("img");
+        ti.src = ph.src;
+        ti.alt = ph.label;
+        t.appendChild(ti);
+        t.addEventListener("click", function () { show(i); });
+        lbThumbs.appendChild(t);
+      });
+    }
+
+    show(startIdx || 0);
+    lbModal.classList.add("open");
+  }
+
+  document.getElementById("lbClose").addEventListener("click", function () {
+    lbModal.classList.remove("open");
+  });
+  lbModal.addEventListener("click", function (ev) {
+    if (ev.target === lbModal) lbModal.classList.remove("open");
+  });
+
+  // Toast
+  var toastTimer = null;
+  function showToast(msg) {
+    var el = document.getElementById("toast");
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove("show"); }, 2200);
+  }
+
+  // Owner Edit Modal
+  var editModal = document.getElementById("editModal");
+  var projEditFields = document.getElementById("projEditFields");
+
+  function openEdit() {
+    document.getElementById("fBrand").value = getField("brand");
+    document.getElementById("fTagline").value = getField("tagline");
+    document.getElementById("fSub").value = getField("sub");
+    document.getElementById("fPhone").value = getField("phone");
+    document.getElementById("fAddress").value = getField("address");
+    document.getElementById("fHours").value = getField("hours");
+    document.getElementById("fArea").value = getField("area");
+
+    projEditFields.innerHTML = "";
+    PROJECTS.forEach(function (p) {
+      var wrap = document.createElement("div");
+      wrap.style.marginBottom = "16px";
+      wrap.innerHTML =
+        '<div class="field-group"><label>' + p.idx + ' 제목</label><input type="text" data-pid="' + p.id + '" data-kind="title"></div>' +
+        '<div class="field-group"><label>' + p.idx + ' 설명</label><textarea data-pid="' + p.id + '" data-kind="desc"></textarea></div>';
+      wrap.querySelector('input').value = getProjTitle(p);
+      wrap.querySelector('textarea').value = getProjDesc(p);
+      projEditFields.appendChild(wrap);
+    });
+
+    editModal.classList.add("open");
+  }
+
+  document.getElementById("openEditBtn").addEventListener("click", openEdit);
+  document.getElementById("editClose").addEventListener("click", function () { editModal.classList.remove("open"); });
+  document.getElementById("editCancel").addEventListener("click", function () { editModal.classList.remove("open"); });
+  editModal.addEventListener("click", function (ev) {
+    if (ev.target === editModal) editModal.classList.remove("open");
+  });
+
+  document.getElementById("editSave").addEventListener("click", function () {
+    writeVal("maru_field_brand", document.getElementById("fBrand").value.trim() || DEFAULTS.brand);
+    writeVal("maru_field_tagline", document.getElementById("fTagline").value.trim() || DEFAULTS.tagline);
+    writeVal("maru_field_sub", document.getElementById("fSub").value.trim() || DEFAULTS.sub);
+    writeVal("maru_field_phone", document.getElementById("fPhone").value.trim() || DEFAULTS.phone);
+    writeVal("maru_field_address", document.getElementById("fAddress").value.trim() || DEFAULTS.address);
+    writeVal("maru_field_hours", document.getElementById("fHours").value.trim() || DEFAULTS.hours);
+    writeVal("maru_field_area", document.getElementById("fArea").value.trim() || DEFAULTS.area);
+
+    projEditFields.querySelectorAll("[data-pid]").forEach(function (el) {
+      var pid = el.getAttribute("data-pid");
+      var kind = el.getAttribute("data-kind");
+      writeVal("maru_proj_" + pid + "_" + kind, el.value.trim());
+    });
+
+    applyFields();
+    renderPortfolio();
+    editModal.classList.remove("open");
+    showToast("저장했어요!");
+  });
+
+  // Init
+  applyFields();
+  renderPortfolio();
+})();
+</script>
+</body>
+</html>
